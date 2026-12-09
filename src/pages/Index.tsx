@@ -8,6 +8,7 @@ import Certificates from "@/components/Certificates";
 import Collaborate from "@/components/Collaborate";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import PortfolioChatbot from "@/components/PortfolioChatbot";
 
 const Index = () => {
   return (
@@ -24,6 +25,7 @@ const Index = () => {
         <Contact />
       </main>
       <Footer />
+      <PortfolioChatbot />
     </div>
   );
 };
